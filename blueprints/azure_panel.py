@@ -7,7 +7,7 @@ from azure.mgmt.network import NetworkManagementClient
 from azure.mgmt.resource import ResourceManagementClient, SubscriptionClient
 from azure.core.exceptions import ClientAuthenticationError, ResourceNotFoundError, HttpResponseError
 
-# 【核心修正】从主程序 app.py 导入共享的 Celery 实例
+# 【核心修正】从主程序 app.py 导入共享的 Celery
 from app import celery
 
 # --- Blueprint Setup & Config ---
